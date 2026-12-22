@@ -10,18 +10,18 @@ if(NOT EXISTS "C:/esp/v6.1.1/esp-idf/components/bootloader/subproject")
   file(MAKE_DIRECTORY "C:/esp/v6.1.1/esp-idf/components/bootloader/subproject")
 endif()
 file(MAKE_DIRECTORY
-  "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader"
-  "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix"
-  "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix/tmp"
-  "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp"
-  "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix/src"
-  "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp"
+  "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader"
+  "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix"
+  "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/tmp"
+  "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp"
+  "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src"
+  "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
+    file(MAKE_DIRECTORY "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
 endif()

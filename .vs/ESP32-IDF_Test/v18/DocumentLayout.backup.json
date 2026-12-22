@@ -3,16 +3,8 @@
   "WorkspaceRootPath": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\sdkconfig||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:firmware\\sdkconfig||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\CMakePresets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:firmware\\CMakePresets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:firmware\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -59,42 +51,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "sdkconfig",
-              "DocumentMoniker": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\sdkconfig",
-              "RelativeDocumentMoniker": "firmware\\sdkconfig",
-              "ToolTip": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\sdkconfig",
-              "RelativeToolTip": "firmware\\sdkconfig",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-22T15:13:36.222Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CMakePresets.json",
-              "DocumentMoniker": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\CMakePresets.json",
-              "RelativeDocumentMoniker": "firmware\\CMakePresets.json",
-              "ToolTip": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\CMakePresets.json",
-              "RelativeToolTip": "firmware\\CMakePresets.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-22T15:13:31.663Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CMakeLists.txt",
-              "DocumentMoniker": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\CMakeLists.txt",
-              "RelativeDocumentMoniker": "firmware\\CMakeLists.txt",
-              "ToolTip": "D:\\My-Projects\\VisualStudio_Sources\\repos\\ESP32-IDF_Test\\firmware\\CMakeLists.txt",
-              "RelativeToolTip": "firmware\\CMakeLists.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-12-22T15:13:12.291Z",
+              "WhenOpened": "2026-12-22T15:34:41.909Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             }

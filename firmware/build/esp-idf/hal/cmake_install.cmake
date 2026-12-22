@@ -2,7 +2,7 @@
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/ESP32_IDF_Test")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/ESP32-IDF_Test")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/esp-idf/hal/install_local_manifest.txt"
+  file(WRITE "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/esp-idf/hal/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

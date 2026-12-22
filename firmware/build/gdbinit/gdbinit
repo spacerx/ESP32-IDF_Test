@@ -1,0 +1,2 @@
+source D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/gdbinit/symbols
+source D:/My-Projects/VisualStudio_Sources/repos/ESP32_IDF_Test/firmware/build/gdbinit/connect

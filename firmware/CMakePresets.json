@@ -1,0 +1,15 @@
+﻿{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "esp32c3",
+      "displayName": "ESP-IDF 6.1.1 - ESP32-C3",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "IDF_TARGET": "esp32c3",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "esp-idf/esp_local_ctrl/libesp_local_ctrl.a"
+			"path" : "esp-idf/fatfs/libfatfs.a"
 		}
 	],
 	"backtrace" : 2,
@@ -26,7 +26,7 @@
 		"files" : 
 		[
 			"C:/esp/v6.1.1/esp-idf/tools/cmake/component.cmake",
-			"C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/CMakeLists.txt",
+			"C:/esp/v6.1.1/esp-idf/components/fatfs/CMakeLists.txt",
 			"C:/esp/v6.1.1/esp-idf/tools/cmake/utilities.cmake"
 		],
 		"nodes" : 
@@ -37,7 +37,7 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 23,
+				"line" : 36,
 				"parent" : 0
 			},
 			{
@@ -149,6 +149,24 @@
 				"parent" : 4
 			},
 			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 347,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 347,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 347,
+				"parent" : 4
+			},
+			{
 				"command" : 3,
 				"file" : 0,
 				"line" : 365,
@@ -158,13 +176,37 @@
 				"command" : 2,
 				"file" : 0,
 				"line" : 344,
-				"parent" : 20
+				"parent" : 23
 			},
 			{
 				"command" : 2,
 				"file" : 0,
 				"line" : 344,
-				"parent" : 20
+				"parent" : 23
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 344,
+				"parent" : 23
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 348,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 348,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 348,
+				"parent" : 4
 			},
 			{
 				"command" : 2,
@@ -260,13 +302,19 @@
 				"command" : 2,
 				"file" : 0,
 				"line" : 345,
-				"parent" : 20
+				"parent" : 23
 			},
 			{
 				"command" : 2,
 				"file" : 0,
 				"line" : 345,
-				"parent" : 20
+				"parent" : 23
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 23
 			},
 			{
 				"command" : 5,
@@ -284,7 +332,7 @@
 				"command" : 5,
 				"file" : 2,
 				"line" : 417,
-				"parent" : 41
+				"parent" : 49
 			},
 			{
 				"command" : 7,
@@ -308,25 +356,19 @@
 				"command" : 9,
 				"file" : 0,
 				"line" : 323,
-				"parent" : 45
-			},
-			{
-				"command" : 10,
-				"file" : 0,
-				"line" : 497,
-				"parent" : 1
+				"parent" : 53
 			},
 			{
 				"command" : 9,
 				"file" : 0,
 				"line" : 323,
-				"parent" : 47
+				"parent" : 53
 			},
 			{
 				"command" : 9,
 				"file" : 0,
 				"line" : 323,
-				"parent" : 47
+				"parent" : 53
 			}
 		]
 	},
@@ -390,72 +432,88 @@
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
 		},
 		{
-			"backtrace" : 5,
-			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
-		},
-		{
-			"backtrace" : 6,
-			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
-		},
-		{
-			"backtrace" : 7,
-			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
-		},
-		{
 			"backtrace" : 8,
-			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		},
 		{
 			"backtrace" : 9,
-			"id" : "__idf_freertos::@7334568587001871092c"
+			"id" : "__idf_esp_blockdev::@327b9569603bec7c97af"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "__idf_esp_driver_sdmmc::@6ccb6c8602dfb90db4d7"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_driver_sdspi::@c293af58c49fe790ac32"
 		},
 		{
 			"backtrace" : 10,
-			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
 		},
 		{
 			"backtrace" : 11,
-			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
 		},
 		{
 			"backtrace" : 12,
-			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+			"id" : "__idf_freertos::@7334568587001871092c"
 		},
 		{
 			"backtrace" : 13,
-			"id" : "__idf_soc::@824f1541829f13857909"
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
 		},
 		{
 			"backtrace" : 14,
-			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
 		},
 		{
 			"backtrace" : 15,
-			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
 		},
 		{
 			"backtrace" : 16,
-			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+			"id" : "__idf_soc::@824f1541829f13857909"
 		},
 		{
 			"backtrace" : 17,
-			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
 		},
 		{
 			"backtrace" : 18,
-			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
 		},
 		{
 			"backtrace" : 19,
-			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
 		},
 		{
 			"backtrace" : 21,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
 		},
 		{
 			"backtrace" : 22,
-			"id" : "__idf_esp_netif::@0dd2a33d00052a11574d"
+			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "__idf_vfs::@57481f90220bce4f7e1a"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "__idf_esp_driver_gpio::@f5f60e7a3e445a08487c"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "__idf_esptool_py::@bf8f55be585a12323665"
 		}
 	],
 	"compileGroups" : 
@@ -467,131 +525,119 @@
 					"fragment" : "@\"D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/toolchain/cflags\" -fdiagnostics-color=always"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-ffunction-sections"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fdata-sections"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wall"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Werror"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-error=unused-function"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-error=unused-variable"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-error=unused-but-set-variable"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-error=deprecated-declarations"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wextra"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-error=extra"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-unused-parameter"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-sign-compare"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Wno-enum-conversion"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-gdwarf-4"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-ggdb"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-Og"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fno-shrink-wrap"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fmacro-prefix-map=D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware=."
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fmacro-prefix-map=C:/esp/v6.1.1/esp-idf=/IDF"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fstrict-volatile-bitfields"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fno-jump-tables"
 				},
 				{
-					"backtrace" : 40,
+					"backtrace" : 48,
 					"fragment" : "-fno-tree-switch-conversion"
 				},
 				{
-					"backtrace" : 42,
+					"backtrace" : 50,
 					"fragment" : "-std=gnu23"
 				},
 				{
-					"backtrace" : 42,
+					"backtrace" : 50,
 					"fragment" : "-Wno-old-style-declaration"
 				},
 				{
-					"backtrace" : 42,
+					"backtrace" : 50,
 					"fragment" : "-fzero-init-padding-bits=all"
 				},
 				{
-					"backtrace" : 42,
+					"backtrace" : 50,
 					"fragment" : "-fno-malloc-dce"
 				}
 			],
 			"defines" : 
 			[
 				{
-					"backtrace" : 43,
+					"backtrace" : 51,
 					"define" : "ESP_PLATFORM"
 				},
 				{
-					"backtrace" : 6,
-					"define" : "ESP_PSA_ITS_AVAILABLE"
-				},
-				{
-					"backtrace" : 43,
+					"backtrace" : 51,
 					"define" : "IDF_VER=\"v6.1.1\""
-				},
-				{
-					"backtrace" : 6,
-					"define" : "MBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\""
-				},
-				{
-					"backtrace" : 6,
-					"define" : "MBEDTLS_MAJOR_VERSION=4"
 				},
 				{
 					"backtrace" : 2,
@@ -602,47 +648,39 @@
 					"define" : "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
 				},
 				{
-					"backtrace" : 6,
-					"define" : "TF_PSA_CRYPTO_USER_CONFIG_FILE=\"mbedtls/esp_config.h\""
-				},
-				{
-					"backtrace" : 43,
+					"backtrace" : 51,
 					"define" : "_GLIBCXX_HAVE_POSIX_SEMAPHORE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 51,
 					"define" : "_GLIBCXX_USE_POSIX_SEMAPHORE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 51,
 					"define" : "_GNU_SOURCE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 51,
 					"define" : "_POSIX_READER_WRITER_LOCKS"
-				},
-				{
-					"backtrace" : 6,
-					"define" : "__STDC_WANT_LIB_EXT1__=0"
 				}
 			],
 			"includes" : 
 			[
 				{
-					"backtrace" : 44,
+					"backtrace" : 52,
 					"path" : "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/config"
 				},
 				{
-					"backtrace" : 46,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/include"
+					"backtrace" : 54,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/diskio"
 				},
 				{
-					"backtrace" : 48,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/proto-c"
+					"backtrace" : 55,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/src"
 				},
 				{
-					"backtrace" : 49,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/src"
+					"backtrace" : 56,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/vfs"
 				},
 				{
 					"backtrace" : 2,
@@ -905,64 +943,40 @@
 					"path" : "C:/esp/v6.1.1/esp-idf/components/lwip/port/esp32xx/include/sys"
 				},
 				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/protocomm/include/common"
+					"backtrace" : 8,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/wear_levelling/include"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_partition/include"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_blockdev/include"
+				},
+				{
+					"backtrace" : 7,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/sdmmc/include"
+				},
+				{
+					"backtrace" : 7,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_hal_sd/include"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sdmmc/include"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sdmmc/legacy/include"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sd_intf/include"
 				},
 				{
 					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/protocomm/include/security"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/protocomm/include/transports"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/protocomm/include/crypto/srp6a"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/protocomm/proto-c"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_timer/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_wifi/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_wifi/include/local"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/nan_app/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_wifi/remote/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_event/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_phy/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_phy/esp32c3/include"
-				},
-				{
-					"backtrace" : 5,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_netif/include"
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sdspi/include"
 				},
 				{
 					"backtrace" : 5,
@@ -989,100 +1003,8 @@
 					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_gpio/include"
 				},
 				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_https_server/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_http_server/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/http_parser"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp-tls"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp-tls/esp-tls-crypto"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/port/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/library"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/core"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/src"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/extras"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/esp_crt_bundle/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/port/psa_driver/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/port/psa_crypto_storage/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_security/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_hal_security/esp32c3/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_hal_security/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/esp-idf/mbedtls/mbedtls/tf-psa-crypto/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/include"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/p256-m"
-				},
-				{
-					"backtrace" : 6,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp/include"
-				},
-				{
-					"backtrace" : 21,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/protobuf-c/protobuf-c"
+					"backtrace" : 24,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/vfs/include"
 				}
 			],
 			"language" : "C",
@@ -1091,7 +1013,15 @@
 				0,
 				1,
 				2,
-				3
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
 			]
 		}
 	],
@@ -1106,23 +1036,23 @@
 			"id" : "__idf_esp_driver_spi::@a108b58494cdd93e678c"
 		},
 		{
-			"backtrace" : 5,
-			"id" : "__idf_console::@4311ed8d271cc0ee1422"
-		},
-		{
 			"backtrace" : 6,
-			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
+			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
+			"id" : "__idf_esp_driver_sdspi::@c293af58c49fe790ac32"
 		},
 		{
-			"backtrace" : 5,
-			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
+			"backtrace" : 8,
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		}
 	],
-	"id" : "__idf_esp_local_ctrl::@d6aad58d2946e56208ef",
+	"id" : "__idf_fatfs::@75ac1d9b25dacc8cc9e7",
 	"interfaceCompileDependencies" : 
 	[
 		{
@@ -1178,63 +1108,75 @@
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
 		},
 		{
-			"backtrace" : 23,
-			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
-		},
-		{
-			"backtrace" : 24,
-			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
-		},
-		{
-			"backtrace" : 25,
-			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
-		},
-		{
-			"backtrace" : 26,
-			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
-		},
-		{
 			"backtrace" : 27,
-			"id" : "__idf_freertos::@7334568587001871092c"
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		},
 		{
 			"backtrace" : 28,
-			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+			"id" : "__idf_esp_blockdev::@327b9569603bec7c97af"
 		},
 		{
 			"backtrace" : 29,
-			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
 			"backtrace" : 30,
-			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+			"id" : "__idf_esp_driver_sdmmc::@6ccb6c8602dfb90db4d7"
 		},
 		{
 			"backtrace" : 31,
-			"id" : "__idf_soc::@824f1541829f13857909"
+			"id" : "__idf_esp_driver_sdspi::@c293af58c49fe790ac32"
 		},
 		{
 			"backtrace" : 32,
-			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
 		},
 		{
 			"backtrace" : 33,
-			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
 		},
 		{
 			"backtrace" : 34,
-			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+			"id" : "__idf_freertos::@7334568587001871092c"
 		},
 		{
 			"backtrace" : 35,
-			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
 		},
 		{
 			"backtrace" : 36,
-			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
 		},
 		{
 			"backtrace" : 37,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 38,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 39,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 40,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 41,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 42,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 43,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 44,
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
 		}
 	],
@@ -1293,72 +1235,88 @@
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
 		},
 		{
-			"backtrace" : 23,
-			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
-		},
-		{
-			"backtrace" : 24,
-			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
-		},
-		{
-			"backtrace" : 25,
-			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
-		},
-		{
-			"backtrace" : 26,
-			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
-		},
-		{
 			"backtrace" : 27,
-			"id" : "__idf_freertos::@7334568587001871092c"
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		},
 		{
 			"backtrace" : 28,
-			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+			"id" : "__idf_esp_blockdev::@327b9569603bec7c97af"
 		},
 		{
 			"backtrace" : 29,
-			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
 			"backtrace" : 30,
-			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+			"id" : "__idf_esp_driver_sdmmc::@6ccb6c8602dfb90db4d7"
 		},
 		{
 			"backtrace" : 31,
-			"id" : "__idf_soc::@824f1541829f13857909"
+			"id" : "__idf_esp_driver_sdspi::@c293af58c49fe790ac32"
 		},
 		{
 			"backtrace" : 32,
-			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
 		},
 		{
 			"backtrace" : 33,
-			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
 		},
 		{
 			"backtrace" : 34,
-			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+			"id" : "__idf_freertos::@7334568587001871092c"
 		},
 		{
 			"backtrace" : 35,
-			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
 		},
 		{
 			"backtrace" : 36,
-			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
 		},
 		{
 			"backtrace" : 37,
-			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
 		},
 		{
 			"backtrace" : 38,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
+			"id" : "__idf_soc::@824f1541829f13857909"
 		},
 		{
 			"backtrace" : 39,
-			"id" : "__idf_esp_netif::@0dd2a33d00052a11574d"
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 40,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 41,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 42,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 43,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 44,
+			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
+			"backtrace" : 45,
+			"id" : "__idf_vfs::@57481f90220bce4f7e1a"
+		},
+		{
+			"backtrace" : 46,
+			"id" : "__idf_esp_driver_gpio::@f5f60e7a3e445a08487c"
+		},
+		{
+			"backtrace" : 47,
+			"id" : "__idf_esptool_py::@bf8f55be585a12323665"
 		}
 	],
 	"linkLibraries" : 
@@ -1416,80 +1374,96 @@
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
 		},
 		{
-			"backtrace" : 5,
-			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
-		},
-		{
-			"backtrace" : 6,
-			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
-		},
-		{
-			"backtrace" : 7,
-			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
-		},
-		{
 			"backtrace" : 8,
-			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		},
 		{
 			"backtrace" : 9,
-			"id" : "__idf_freertos::@7334568587001871092c"
+			"id" : "__idf_esp_blockdev::@327b9569603bec7c97af"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "__idf_esp_driver_sdmmc::@6ccb6c8602dfb90db4d7"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_driver_sdspi::@c293af58c49fe790ac32"
 		},
 		{
 			"backtrace" : 10,
-			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
 		},
 		{
 			"backtrace" : 11,
-			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
 		},
 		{
 			"backtrace" : 12,
-			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+			"id" : "__idf_freertos::@7334568587001871092c"
 		},
 		{
 			"backtrace" : 13,
-			"id" : "__idf_soc::@824f1541829f13857909"
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
 		},
 		{
 			"backtrace" : 14,
-			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
 		},
 		{
 			"backtrace" : 15,
-			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
 		},
 		{
 			"backtrace" : 16,
-			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+			"id" : "__idf_soc::@824f1541829f13857909"
 		},
 		{
 			"backtrace" : 17,
-			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
 		},
 		{
 			"backtrace" : 18,
-			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
 		},
 		{
 			"backtrace" : 19,
-			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
 		},
 		{
 			"backtrace" : 21,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
 		},
 		{
 			"backtrace" : 22,
-			"id" : "__idf_esp_netif::@0dd2a33d00052a11574d"
+			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "__idf_vfs::@57481f90220bce4f7e1a"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "__idf_esp_driver_gpio::@f5f60e7a3e445a08487c"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "__idf_esptool_py::@bf8f55be585a12323665"
 		}
 	],
-	"name" : "__idf_esp_local_ctrl",
-	"nameOnDisk" : "libesp_local_ctrl.a",
+	"name" : "__idf_fatfs",
+	"nameOnDisk" : "libfatfs.a",
 	"paths" : 
 	{
-		"build" : "esp-idf/esp_local_ctrl",
-		"source" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl"
+		"build" : "esp-idf/fatfs",
+		"source" : "C:/esp/v6.1.1/esp-idf/components/fatfs"
 	},
 	"sourceGroups" : 
 	[
@@ -1500,7 +1474,15 @@
 				0,
 				1,
 				2,
-				3
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
 			]
 		}
 	],
@@ -1509,25 +1491,73 @@
 		{
 			"backtrace" : 2,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/src/esp_local_ctrl.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/diskio/diskio.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 2,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/src/esp_local_ctrl_handler.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/diskio/diskio_rawflash.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 2,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/proto-c/esp_local_ctrl.pb-c.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/diskio/diskio_wl.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 2,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl/src/esp_local_ctrl_transport_httpd.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/diskio/diskio_bdl.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/src/ff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/src/ffunicode.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/port/freertos/ffsystem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/diskio/diskio_sdmmc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/vfs/vfs_fat.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/vfs/vfs_fat_sdmmc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/vfs/vfs_fat_spiflash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "C:/esp/v6.1.1/esp-idf/components/fatfs/vfs/vfs_fat_bdl.c",
 			"sourceGroupIndex" : 0
 		}
 	],

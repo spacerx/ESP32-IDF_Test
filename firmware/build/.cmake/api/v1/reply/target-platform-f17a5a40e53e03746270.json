@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/utilities/libutilities.a"
+			"path" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/platform/libplatform.a"
 		}
 	],
 	"backtrace" : 3,
@@ -31,7 +31,7 @@
 		"files" : 
 		[
 			"C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/objlib.cmake",
-			"C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeLists.txt",
+			"C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/platform/CMakeLists.txt",
 			"C:/esp/v6.1.1/esp-idf/components/mbedtls/CMakeLists.txt",
 			"C:/esp/v6.1.1/esp-idf/tools/cmake/component.cmake",
 			"C:/esp/v6.1.1/esp-idf/tools/cmake/utilities.cmake",
@@ -64,7 +64,7 @@
 			{
 				"command" : 2,
 				"file" : 2,
-				"line" : 313,
+				"line" : 312,
 				"parent" : 4
 			},
 			{
@@ -868,20 +868,17 @@
 				0,
 				1,
 				2,
-				3,
-				4,
-				5,
-				6
+				3
 			]
 		}
 	],
 	"dependencies" : 
 	[
 		{
-			"id" : "platform::@ac47b9366e95332d0a41"
+			"id" : "pqcp::@8428104a4905c20302bc"
 		}
 	],
-	"id" : "utilities::@53a901888592676506cc",
+	"id" : "platform::@ac47b9366e95332d0a41",
 	"interfaceCompileDependencies" : 
 	[
 		{
@@ -1055,12 +1052,12 @@
 			"id" : "__idf_esp_security::@5b2a55663fe2034faa8b"
 		}
 	],
-	"name" : "utilities",
-	"nameOnDisk" : "libutilities.a",
+	"name" : "platform",
+	"nameOnDisk" : "libplatform.a",
 	"paths" : 
 	{
-		"build" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/utilities",
-		"source" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities"
+		"build" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/platform",
+		"source" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/platform"
 	},
 	"sourceGroups" : 
 	[
@@ -1071,10 +1068,7 @@
 				0,
 				1,
 				2,
-				3,
-				4,
-				5,
-				6
+				3
 			]
 		}
 	],
@@ -1083,43 +1077,25 @@
 		{
 			"backtrace" : 3,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/asn1parse.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/platform/memory_buffer_alloc.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 3,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/asn1write.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/platform/platform.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 3,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/base64.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/platform/platform_util.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 3,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/constant_time.c",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 3,
-			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/oid.c",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 3,
-			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/pem.c",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 3,
-			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/utilities/pkcs5.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/platform/threading.c",
 			"sourceGroupIndex" : 0
 		}
 	],

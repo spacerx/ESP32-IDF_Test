@@ -39,10 +39,10 @@
 	"orderDependencies" : 
 	[
 		{
-			"id" : "mbedx509::@12759e2a35724d846b97"
+			"id" : "mbedtls::@12759e2a35724d846b97"
 		},
 		{
-			"id" : "mbedtls::@12759e2a35724d846b97"
+			"id" : "mbedx509::@12759e2a35724d846b97"
 		}
 	],
 	"paths" : 

@@ -61,19 +61,16 @@
 			"id" : "__idf_esp_driver_gptimer::@b8628cd9d7b32710339f"
 		},
 		{
-			"id" : "__idf_driver::@76403182dd99a02c203e"
-		},
-		{
 			"id" : "__idf_esp_blockdev_util::@d23c2a3f92d58ca67124"
 		},
 		{
 			"id" : "__idf_esp_driver_spi::@a108b58494cdd93e678c"
 		},
 		{
-			"id" : "__idf_cmock::@38f9eb59693b7394f54c"
+			"id" : "__idf_unity::@fec746937506b5690992"
 		},
 		{
-			"id" : "__idf_unity::@fec746937506b5690992"
+			"id" : "__idf_cmock::@38f9eb59693b7394f54c"
 		},
 		{
 			"id" : "__idf_console::@4311ed8d271cc0ee1422"
@@ -82,10 +79,7 @@
 			"id" : "__idf_esp_hal_twai::@51ba563199ada2b3f0ba"
 		},
 		{
-			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
-		},
-		{
-			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+			"id" : "__idf_driver::@76403182dd99a02c203e"
 		},
 		{
 			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
@@ -94,10 +88,16 @@
 			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
 		},
 		{
-			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
+			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+		},
+		{
+			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
 		},
 		{
 			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
+		},
+		{
+			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
 		},
 		{
 			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
@@ -124,24 +124,6 @@
 			"id" : "__idf_esp_hid::@15df40e16a5d8775dd9b"
 		},
 		{
-			"id" : "__idf_esp_local_ctrl::@d6aad58d2946e56208ef"
-		},
-		{
-			"id" : "__idf_fatfs::@75ac1d9b25dacc8cc9e7"
-		},
-		{
-			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
-		},
-		{
-			"id" : "__idf_rt::@c044be52929cb104e3c1"
-		},
-		{
-			"id" : "__idf_spiffs::@df881b71474064c86689"
-		},
-		{
-			"id" : "__idf_main::@7368607ed66887415643"
-		},
-		{
 			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
 		},
 		{
@@ -152,6 +134,24 @@
 		},
 		{
 			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
+		},
+		{
+			"id" : "__idf_esp_local_ctrl::@d6aad58d2946e56208ef"
+		},
+		{
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
+		},
+		{
+			"id" : "__idf_fatfs::@75ac1d9b25dacc8cc9e7"
+		},
+		{
+			"id" : "__idf_rt::@c044be52929cb104e3c1"
+		},
+		{
+			"id" : "__idf_spiffs::@df881b71474064c86689"
+		},
+		{
+			"id" : "__idf_main::@7368607ed66887415643"
 		}
 	],
 	"id" : "__ldgen_output_sections.ld::@6890427a1f51a3e7e1df",
@@ -159,31 +159,31 @@
 	"orderDependencies" : 
 	[
 		{
-			"id" : "esp_wifi_espnow::@c33f1523799863800685"
-		},
-		{
 			"id" : "esp_wifi_core::@c33f1523799863800685"
 		},
 		{
-			"id" : "esp_wifi_net80211::@c33f1523799863800685"
+			"id" : "esp_phy_libphy::@c4472d8d68a6cb344214"
 		},
 		{
 			"id" : "esp_wifi_mesh::@c33f1523799863800685"
 		},
 		{
-			"id" : "esp_wifi_wapi::@c33f1523799863800685"
-		},
-		{
 			"id" : "esp_phy_libbtbb::@c4472d8d68a6cb344214"
 		},
 		{
-			"id" : "esp_phy_libphy::@c4472d8d68a6cb344214"
+			"id" : "esp_wifi_espnow::@c33f1523799863800685"
+		},
+		{
+			"id" : "esp_wifi_net80211::@c33f1523799863800685"
 		},
 		{
 			"id" : "esp_wifi_pp::@c33f1523799863800685"
 		},
 		{
 			"id" : "esp_wifi_smartconfig::@c33f1523799863800685"
+		},
+		{
+			"id" : "esp_wifi_wapi::@c33f1523799863800685"
 		},
 		{
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
@@ -195,10 +195,10 @@
 			"id" : "__idf_esp_hal_dma::@f4b833e26722ccc11f8a"
 		},
 		{
-			"id" : "__idf_esp_hal_gpspi::@d16508dabbfa00929b18"
+			"id" : "__idf_esp_hal_clock::@7df5f860d31a56433f44"
 		},
 		{
-			"id" : "__idf_esp_hal_clock::@7df5f860d31a56433f44"
+			"id" : "__idf_esp_hal_gpspi::@d16508dabbfa00929b18"
 		},
 		{
 			"id" : "__idf_esp_hal_mspi::@91a3d28e224bfd752ee2"
@@ -207,10 +207,13 @@
 			"id" : "__idf_esp_hal_security::@cf877d0c90cb84121b2e"
 		},
 		{
+			"id" : "__idf_esp_bootloader_format::@d2aa1b1547bed85670ee"
+		},
+		{
 			"id" : "__idf_esp_app_format::@08c2bdce7fd85cdbea06"
 		},
 		{
-			"id" : "__idf_esp_bootloader_format::@d2aa1b1547bed85670ee"
+			"id" : "__idf_esp_partition::@d7cc29bd06eede980e19"
 		},
 		{
 			"id" : "__idf_app_update::@cc3b426666063acc9674"
@@ -219,19 +222,16 @@
 			"id" : "__idf_efuse::@2da764c922f8b73e9c75"
 		},
 		{
-			"id" : "__idf_esp_partition::@d7cc29bd06eede980e19"
+			"id" : "__idf_esp_security::@5b2a55663fe2034faa8b"
 		},
 		{
 			"id" : "__idf_esp_driver_gpio::@f5f60e7a3e445a08487c"
 		},
 		{
-			"id" : "__idf_esp_security::@5b2a55663fe2034faa8b"
+			"id" : "__idf_esp_pm::@c93acdd4f72df5fa58db"
 		},
 		{
 			"id" : "__idf_esp_hal_uart::@ec2e30ced93796620e8c"
-		},
-		{
-			"id" : "__idf_esp_pm::@c93acdd4f72df5fa58db"
 		},
 		{
 			"id" : "__idf_esp_mm::@346d49dc35574b4eea7e"
@@ -258,10 +258,10 @@
 			"id" : "__idf_esp_hal_wdt::@b2961a5a9dc46e76b372"
 		},
 		{
-			"id" : "__idf_bootloader_support::@d88583f91142925c6676"
+			"id" : "__idf_esp_hal_ana_conv::@39e8285db2db855a8cb3"
 		},
 		{
-			"id" : "__idf_esp_hal_ana_conv::@39e8285db2db855a8cb3"
+			"id" : "__idf_bootloader_support::@d88583f91142925c6676"
 		},
 		{
 			"id" : "__idf_spi_flash::@6f8a8c72478269b2cd60"
@@ -270,16 +270,16 @@
 			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
 		},
 		{
-			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
-		},
-		{
 			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
 		},
 		{
-			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
 		},
 		{
 			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
 		},
 		{
 			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
@@ -300,6 +300,9 @@
 			"id" : "__idf_esp_hal_systimer::@44bdb29a90732436569e"
 		},
 		{
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
 			"id" : "__idf_freertos::@7334568587001871092c"
 		},
 		{
@@ -318,10 +321,10 @@
 			"id" : "__idf_esp_ringbuf::@ad62994b1ce98b81017d"
 		},
 		{
-			"id" : "__idf_esp_driver_uart::@7494562dd0db45cfd3ba"
+			"id" : "__idf_esp_psram::@222fc793c25100a4848d"
 		},
 		{
-			"id" : "__idf_esp_psram::@222fc793c25100a4848d"
+			"id" : "__idf_esp_driver_uart::@7494562dd0db45cfd3ba"
 		},
 		{
 			"id" : "__idf_esp_driver_gptimer::@b8628cd9d7b32710339f"
@@ -330,10 +333,10 @@
 			"id" : "__idf_esp_event::@1426f3cbfb4523713151"
 		},
 		{
-			"id" : "__idf_nvs_flash::@b6cf96db3b320cf2c923"
+			"id" : "__idf_nvs_sec_provider::@06580cba064af97f59fd"
 		},
 		{
-			"id" : "__idf_nvs_sec_provider::@06580cba064af97f59fd"
+			"id" : "__idf_nvs_flash::@b6cf96db3b320cf2c923"
 		},
 		{
 			"id" : "__idf_esp_phy::@c4472d8d68a6cb344214"
@@ -348,16 +351,13 @@
 			"id" : "__idf_lwip::@72bd17b7eb336521f94d"
 		},
 		{
-			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
-		},
-		{
-			"id" : "__idf_driver::@76403182dd99a02c203e"
-		},
-		{
-			"id" : "__idf_http_parser::@358cb9c2b49fd348008f"
+			"id" : "__idf_esp_netif::@0dd2a33d00052a11574d"
 		},
 		{
 			"id" : "__idf_esp-tls::@fec40229f530785b7d3e"
+		},
+		{
+			"id" : "__idf_http_parser::@358cb9c2b49fd348008f"
 		},
 		{
 			"id" : "__idf_esp_adc::@847b8318c687ffb50ebb"
@@ -366,16 +366,13 @@
 			"id" : "__idf_esp_blockdev_util::@d23c2a3f92d58ca67124"
 		},
 		{
-			"id" : "__idf_esp_netif::@0dd2a33d00052a11574d"
-		},
-		{
 			"id" : "__idf_wpa_supplicant::@2124e86f93fbab1c8043"
 		},
 		{
-			"id" : "__idf_esp_wifi::@c33f1523799863800685"
+			"id" : "__idf_esp_coex::@63a11468974fcf3715f9"
 		},
 		{
-			"id" : "__idf_esp_coex::@63a11468974fcf3715f9"
+			"id" : "__idf_esp_wifi::@c33f1523799863800685"
 		},
 		{
 			"id" : "__idf_esp_driver_spi::@a108b58494cdd93e678c"
@@ -384,10 +381,10 @@
 			"id" : "__idf_esp_gdbstub::@377a8c6ee3088554e323"
 		},
 		{
-			"id" : "__idf_cmock::@38f9eb59693b7394f54c"
+			"id" : "__idf_unity::@fec746937506b5690992"
 		},
 		{
-			"id" : "__idf_unity::@fec746937506b5690992"
+			"id" : "__idf_cmock::@38f9eb59693b7394f54c"
 		},
 		{
 			"id" : "__idf_console::@4311ed8d271cc0ee1422"
@@ -399,10 +396,7 @@
 			"id" : "__idf_esp_hal_twai::@51ba563199ada2b3f0ba"
 		},
 		{
-			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
-		},
-		{
-			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+			"id" : "__idf_driver::@76403182dd99a02c203e"
 		},
 		{
 			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
@@ -411,16 +405,22 @@
 			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
 		},
 		{
-			"id" : "__idf_esp_hal_i2s::@139b5d4f8e04a8e7dd24"
-		},
-		{
 			"id" : "__idf_esp_driver_i2s::@5dbaceb9cb1526e2b88d"
 		},
 		{
-			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
+			"id" : "__idf_esp_hal_i2s::@139b5d4f8e04a8e7dd24"
+		},
+		{
+			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+		},
+		{
+			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
 		},
 		{
 			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
+		},
+		{
+			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
 		},
 		{
 			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
@@ -456,28 +456,10 @@
 			"id" : "__idf_esp_http_server::@1e8eede8f41363800887"
 		},
 		{
-			"id" : "__idf_esp_https_ota::@55ee5ec07370a5473c2b"
-		},
-		{
-			"id" : "__idf_esp_local_ctrl::@d6aad58d2946e56208ef"
-		},
-		{
-			"id" : "__idf_fatfs::@75ac1d9b25dacc8cc9e7"
-		},
-		{
-			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
-		},
-		{
-			"id" : "__idf_rt::@c044be52929cb104e3c1"
-		},
-		{
-			"id" : "__idf_spiffs::@df881b71474064c86689"
-		},
-		{
-			"id" : "__idf_main::@7368607ed66887415643"
-		},
-		{
 			"id" : "__idf_esp_https_server::@a47490a9e49b7eabdb18"
+		},
+		{
+			"id" : "__idf_esp_https_ota::@55ee5ec07370a5473c2b"
 		},
 		{
 			"id" : "__idf_esp_lcd::@d5a84597e1633c9ab0d3"
@@ -487,6 +469,24 @@
 		},
 		{
 			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
+		},
+		{
+			"id" : "__idf_esp_local_ctrl::@d6aad58d2946e56208ef"
+		},
+		{
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
+		},
+		{
+			"id" : "__idf_fatfs::@75ac1d9b25dacc8cc9e7"
+		},
+		{
+			"id" : "__idf_rt::@c044be52929cb104e3c1"
+		},
+		{
+			"id" : "__idf_spiffs::@df881b71474064c86689"
+		},
+		{
+			"id" : "__idf_main::@7368607ed66887415643"
 		}
 	],
 	"paths" : 

@@ -4,6 +4,6 @@
     "\\firmware",
     "\\firmware\\main"
   ],
-  "SelectedNode": "\\firmware\\main\\main.cpp",
+  "SelectedNode": "\\firmware\\CMakeLists.txt",
   "PreviewInSolutionExplorer": false
 }

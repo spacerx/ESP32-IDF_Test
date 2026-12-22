@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/CMakeFiles/bootloader
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/CMakeFiles/bootloader.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/CMakeFiles/bootloader-complete.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

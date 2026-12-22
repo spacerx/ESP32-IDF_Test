@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "ESP32-IDF_Test",
-    "project_version":    "7010b4e-dirty",
+    "project_version":    "3129dba-dirty",
     "project_path":       "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware",
     "idf_path":           "C:/esp/v6.1.1/esp-idf",
     "build_dir":          "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build",

@@ -3062,6 +3062,10 @@
 			"id" : "__idf_driver::@76403182dd99a02c203e"
 		},
 		{
+			"backtrace" : 83,
+			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+		},
+		{
 			"backtrace" : 78,
 			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
 		},
@@ -3070,20 +3074,16 @@
 			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
 		},
 		{
-			"backtrace" : 83,
-			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
-		},
-		{
 			"backtrace" : 82,
 			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
 		},
 		{
-			"backtrace" : 85,
-			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
-		},
-		{
 			"backtrace" : 84,
 			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
+		},
+		{
+			"backtrace" : 85,
+			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
 		},
 		{
 			"backtrace" : 86,
@@ -6652,16 +6652,16 @@
 	"orderDependencies" : 
 	[
 		{
-			"backtrace" : 244,
-			"id" : "__idf_build_target::@6890427a1f51a3e7e1df"
-		},
-		{
 			"backtrace" : 197,
 			"id" : "_project_elf_src::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 199,
 			"id" : "__ldgen_output_sections.ld::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 244,
+			"id" : "__idf_build_target::@6890427a1f51a3e7e1df"
 		}
 	],
 	"paths" : 

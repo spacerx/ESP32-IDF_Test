@@ -3018,6 +3018,10 @@
 	"dependencies" : 
 	[
 		{
+			"backtrace" : 10,
+			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
 			"backtrace" : 197,
 			"id" : "_project_elf_src::@6890427a1f51a3e7e1df"
 		},
@@ -3026,16 +3030,8 @@
 			"id" : "__ldgen_output_sections.ld::@6890427a1f51a3e7e1df"
 		},
 		{
-			"backtrace" : 10,
-			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
-		},
-		{
 			"backtrace" : 54,
 			"id" : "__idf_esp_driver_gptimer::@b8628cd9d7b32710339f"
-		},
-		{
-			"backtrace" : 77,
-			"id" : "__idf_esp_blockdev_util::@d23c2a3f92d58ca67124"
 		},
 		{
 			"backtrace" : 66,
@@ -3062,8 +3058,8 @@
 			"id" : "__idf_driver::@76403182dd99a02c203e"
 		},
 		{
-			"backtrace" : 83,
-			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+			"backtrace" : 77,
+			"id" : "__idf_esp_blockdev_util::@d23c2a3f92d58ca67124"
 		},
 		{
 			"backtrace" : 78,
@@ -3078,16 +3074,20 @@
 			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
 		},
 		{
+			"backtrace" : 83,
+			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+		},
+		{
 			"backtrace" : 84,
 			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
 		},
 		{
-			"backtrace" : 85,
-			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
-		},
-		{
 			"backtrace" : 86,
 			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
+		},
+		{
+			"backtrace" : 85,
+			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
 		},
 		{
 			"backtrace" : 87,
@@ -3126,24 +3126,24 @@
 			"id" : "__idf_esp_lcd::@d5a84597e1633c9ab0d3"
 		},
 		{
-			"backtrace" : 100,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
-		},
-		{
 			"backtrace" : 101,
 			"id" : "__idf_protocomm::@d76d01c8dec06205e1fc"
+		},
+		{
+			"backtrace" : 100,
+			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
 		},
 		{
 			"backtrace" : 102,
 			"id" : "__idf_esp_local_ctrl::@d6aad58d2946e56208ef"
 		},
 		{
-			"backtrace" : 104,
-			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
-		},
-		{
 			"backtrace" : 105,
 			"id" : "__idf_fatfs::@75ac1d9b25dacc8cc9e7"
+		},
+		{
+			"backtrace" : 104,
+			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		},
 		{
 			"backtrace" : 106,

@@ -3050,6 +3050,14 @@
 			"id" : "__idf_console::@4311ed8d271cc0ee1422"
 		},
 		{
+			"backtrace" : 78,
+			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
+		},
+		{
+			"backtrace" : 79,
+			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
+		},
+		{
 			"backtrace" : 72,
 			"id" : "__idf_esp_hal_twai::@51ba563199ada2b3f0ba"
 		},
@@ -3062,36 +3070,16 @@
 			"id" : "__idf_esp_blockdev_util::@d23c2a3f92d58ca67124"
 		},
 		{
-			"backtrace" : 78,
-			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
-		},
-		{
-			"backtrace" : 79,
-			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
-		},
-		{
-			"backtrace" : 83,
-			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
-		},
-		{
-			"backtrace" : 82,
-			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
-		},
-		{
-			"backtrace" : 84,
-			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
-		},
-		{
 			"backtrace" : 85,
 			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
 		},
 		{
-			"backtrace" : 87,
-			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
-		},
-		{
 			"backtrace" : 86,
 			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
+		},
+		{
+			"backtrace" : 87,
+			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
 		},
 		{
 			"backtrace" : 88,
@@ -3102,8 +3090,20 @@
 			"id" : "__idf_esp_driver_sdspi::@c293af58c49fe790ac32"
 		},
 		{
-			"backtrace" : 100,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
+			"backtrace" : 90,
+			"id" : "__idf_esp_driver_tsens::@dad043442c4ac9e51f1a"
+		},
+		{
+			"backtrace" : 82,
+			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
+		},
+		{
+			"backtrace" : 83,
+			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+		},
+		{
+			"backtrace" : 84,
+			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
 		},
 		{
 			"backtrace" : 101,
@@ -3122,8 +3122,8 @@
 			"id" : "__idf_wear_levelling::@cb21b0d7c0815cff11c6"
 		},
 		{
-			"backtrace" : 90,
-			"id" : "__idf_esp_driver_tsens::@dad043442c4ac9e51f1a"
+			"backtrace" : 106,
+			"id" : "__idf_rt::@c044be52929cb104e3c1"
 		},
 		{
 			"backtrace" : 91,
@@ -3146,12 +3146,12 @@
 			"id" : "__idf_esp_lcd::@d5a84597e1633c9ab0d3"
 		},
 		{
-			"backtrace" : 107,
-			"id" : "__idf_spiffs::@df881b71474064c86689"
+			"backtrace" : 100,
+			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
 		},
 		{
-			"backtrace" : 106,
-			"id" : "__idf_rt::@c044be52929cb104e3c1"
+			"backtrace" : 107,
+			"id" : "__idf_spiffs::@df881b71474064c86689"
 		},
 		{
 			"backtrace" : 108,

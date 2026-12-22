@@ -440,11 +440,11 @@
 			"id" : "__idf_esp_blockdev::@327b9569603bec7c97af"
 		},
 		{
-			"backtrace" : 7,
+			"backtrace" : 6,
 			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
-			"backtrace" : 6,
+			"backtrace" : 7,
 			"id" : "__idf_esp_driver_sdmmc::@6ccb6c8602dfb90db4d7"
 		},
 		{
@@ -955,23 +955,23 @@
 					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_blockdev/include"
 				},
 				{
-					"backtrace" : 7,
+					"backtrace" : 6,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/sdmmc/include"
 				},
 				{
-					"backtrace" : 7,
+					"backtrace" : 6,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_hal_sd/include"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sdmmc/include"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sdmmc/legacy/include"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_driver_sd_intf/include"
 				},
 				{
@@ -1037,11 +1037,11 @@
 		},
 		{
 			"backtrace" : 6,
-			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
 			"backtrace" : 7,
-			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
+			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
 		},
 		{
 			"backtrace" : 5,
@@ -1382,11 +1382,11 @@
 			"id" : "__idf_esp_blockdev::@327b9569603bec7c97af"
 		},
 		{
-			"backtrace" : 7,
+			"backtrace" : 6,
 			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
-			"backtrace" : 6,
+			"backtrace" : 7,
 			"id" : "__idf_esp_driver_sdmmc::@6ccb6c8602dfb90db4d7"
 		},
 		{

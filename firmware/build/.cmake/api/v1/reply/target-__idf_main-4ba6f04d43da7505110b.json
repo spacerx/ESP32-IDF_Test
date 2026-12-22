@@ -2092,6 +2092,14 @@
 		},
 		{
 			"backtrace" : 5,
+			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
+		},
+		{
+			"backtrace" : 5,
 			"id" : "__idf_esp_hal_twai::@51ba563199ada2b3f0ba"
 		},
 		{
@@ -2104,35 +2112,15 @@
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_esp_driver_cam::@d005630ea6316acc7c7d"
-		},
-		{
-			"backtrace" : 5,
-			"id" : "__idf_esp_driver_i2c::@823c83e66a2d740aac64"
-		},
-		{
-			"backtrace" : 5,
-			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
-		},
-		{
-			"backtrace" : 5,
-			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
-		},
-		{
-			"backtrace" : 5,
-			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
-		},
-		{
-			"backtrace" : 5,
 			"id" : "__idf_esp_driver_rmt::@0efb206e593213c2b54a"
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
+			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_sdmmc::@89ed5bca1750ffbc7db6"
+			"id" : "__idf_esp_driver_sd_intf::@9cb2f063b9dd7d282253"
 		},
 		{
 			"backtrace" : 5,
@@ -2144,7 +2132,19 @@
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
+			"id" : "__idf_esp_driver_tsens::@dad043442c4ac9e51f1a"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_hal_ledc::@f7e0a64d676c21278c1e"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_driver_ledc::@9a01f21f38f01238ca77"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_hal_rmt::@de1b8987904643f454ff"
 		},
 		{
 			"backtrace" : 5,
@@ -2164,7 +2164,7 @@
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_esp_driver_tsens::@dad043442c4ac9e51f1a"
+			"id" : "__idf_rt::@c044be52929cb104e3c1"
 		},
 		{
 			"backtrace" : 5,
@@ -2188,11 +2188,11 @@
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_spiffs::@df881b71474064c86689"
+			"id" : "__idf_protobuf-c::@b14513c4bd859268ec22"
 		},
 		{
 			"backtrace" : 5,
-			"id" : "__idf_rt::@c044be52929cb104e3c1"
+			"id" : "__idf_spiffs::@df881b71474064c86689"
 		}
 	],
 	"id" : "__idf_main::@7368607ed66887415643",

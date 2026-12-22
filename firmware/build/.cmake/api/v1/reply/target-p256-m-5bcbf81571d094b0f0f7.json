@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/libeverest.a"
+			"path" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/libp256-m.a"
 		}
 	],
 	"backtrace" : 1,
@@ -12,6 +12,7 @@
 		"commands" : 
 		[
 			"add_library",
+			"target_link_libraries",
 			"add_compile_options",
 			"idf_component_register",
 			"add_c_compile_options",
@@ -26,9 +27,9 @@
 		],
 		"files" : 
 		[
-			"C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/CMakeLists.txt",
-			"C:/esp/v6.1.1/esp-idf/tools/cmake/component.cmake",
+			"C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/CMakeLists.txt",
 			"C:/esp/v6.1.1/esp-idf/components/mbedtls/CMakeLists.txt",
+			"C:/esp/v6.1.1/esp-idf/tools/cmake/component.cmake",
 			"C:/esp/v6.1.1/esp-idf/tools/cmake/utilities.cmake",
 			"C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/CMakeLists.txt"
 		],
@@ -44,138 +45,144 @@
 				"parent" : 0
 			},
 			{
-				"file" : 2
-			},
-			{
-				"command" : 2,
-				"file" : 2,
-				"line" : 66,
-				"parent" : 2
+				"file" : 1
 			},
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 479,
-				"parent" : 3
+				"line" : 310,
+				"parent" : 2
 			},
 			{
 				"command" : 3,
 				"file" : 1,
-				"line" : 481,
-				"parent" : 3
+				"line" : 66,
+				"parent" : 2
 			},
 			{
-				"command" : 1,
+				"command" : 2,
+				"file" : 2,
+				"line" : 479,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 481,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
 				"file" : 3,
 				"line" : 417,
-				"parent" : 5
+				"parent" : 6
 			},
 			{
-				"command" : 6,
+				"command" : 7,
 				"file" : 0,
 				"line" : 16,
 				"parent" : 0
 			},
 			{
-				"command" : 5,
+				"command" : 6,
 				"file" : 4,
 				"line" : 242,
-				"parent" : 7
+				"parent" : 8
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 264,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 266,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 269,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 272,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 275,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 280,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
+				"command" : 5,
 				"file" : 4,
 				"line" : 284,
-				"parent" : 8
+				"parent" : 9
 			},
 			{
-				"command" : 4,
-				"file" : 2,
+				"command" : 5,
+				"file" : 1,
 				"line" : 225,
 				"parent" : 2
 			},
 			{
-				"command" : 7,
-				"file" : 1,
-				"line" : 480,
-				"parent" : 3
-			},
-			{
 				"command" : 8,
 				"file" : 2,
+				"line" : 480,
+				"parent" : 4
+			},
+			{
+				"command" : 9,
+				"file" : 1,
 				"line" : 218,
 				"parent" : 2
 			},
 			{
-				"command" : 8,
-				"file" : 2,
+				"command" : 9,
+				"file" : 1,
 				"line" : 220,
 				"parent" : 2
 			},
 			{
-				"command" : 9,
+				"command" : 10,
 				"file" : 0,
-				"line" : 27,
+				"line" : 28,
 				"parent" : 0
 			},
 			{
-				"command" : 8,
+				"command" : 9,
 				"file" : 4,
 				"line" : 404,
-				"parent" : 20
+				"parent" : 21
 			},
 			{
-				"command" : 10,
-				"file" : 1,
-				"line" : 478,
-				"parent" : 3
-			},
-			{
-				"command" : 10,
+				"command" : 11,
 				"file" : 2,
+				"line" : 478,
+				"parent" : 4
+			},
+			{
+				"command" : 11,
+				"file" : 1,
 				"line" : 157,
 				"parent" : 2
 			},
 			{
-				"command" : 11,
+				"command" : 12,
 				"file" : 0,
-				"line" : 17,
+				"line" : 18,
 				"parent" : 0
 			}
 		]
@@ -238,6 +245,10 @@
 		{
 			"backtrace" : 1,
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_security::@5b2a55663fe2034faa8b"
 		}
 	],
 	"compileGroups" : 
@@ -249,170 +260,170 @@
 					"fragment" : "@\"D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/toolchain/cflags\" -fdiagnostics-color=always"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-ffunction-sections"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fdata-sections"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wall"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Werror"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-error=unused-function"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-error=unused-variable"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-error=unused-but-set-variable"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-error=deprecated-declarations"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wextra"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-error=extra"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-unused-parameter"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-sign-compare"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Wno-enum-conversion"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-gdwarf-4"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-ggdb"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-Og"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fno-shrink-wrap"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fmacro-prefix-map=D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware=."
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fmacro-prefix-map=C:/esp/v6.1.1/esp-idf=/IDF"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fstrict-volatile-bitfields"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fno-jump-tables"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"fragment" : "-fno-tree-switch-conversion"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"fragment" : "-std=gnu23"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"fragment" : "-Wno-old-style-declaration"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"fragment" : "-fzero-init-padding-bits=all"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
 					"fragment" : "-fno-malloc-dce"
 				},
 				{
-					"backtrace" : 9,
+					"backtrace" : 10,
 					"fragment" : "-Wwrite-strings"
 				},
 				{
-					"backtrace" : 9,
+					"backtrace" : 10,
 					"fragment" : "-Wmissing-prototypes"
 				},
 				{
-					"backtrace" : 10,
+					"backtrace" : 11,
 					"fragment" : "-Wformat=2"
 				},
 				{
-					"backtrace" : 10,
+					"backtrace" : 11,
 					"fragment" : "-Wno-format-nonliteral"
 				},
 				{
-					"backtrace" : 11,
+					"backtrace" : 12,
 					"fragment" : "-Wvla"
 				},
 				{
-					"backtrace" : 12,
+					"backtrace" : 13,
 					"fragment" : "-Wlogical-op"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 14,
 					"fragment" : "-Wshadow"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 15,
 					"fragment" : "-Wformat-signedness"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 16,
 					"fragment" : "-Wformat-overflow=2"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 16,
 					"fragment" : "-Wformat-truncation"
 				},
 				{
-					"backtrace" : 16,
+					"backtrace" : 17,
 					"fragment" : "-Os"
 				}
 			],
 			"defines" : 
 			[
 				{
-					"backtrace" : 17,
+					"backtrace" : 18,
 					"define" : "ESP_PLATFORM"
 				},
 				{
-					"backtrace" : 17,
+					"backtrace" : 18,
 					"define" : "IDF_VER=\"v6.1.1\""
 				},
 				{
-					"backtrace" : 18,
+					"backtrace" : 19,
 					"define" : "MBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\""
 				},
 				{
-					"backtrace" : 19,
+					"backtrace" : 20,
 					"define" : "MBEDTLS_MAJOR_VERSION=4"
 				},
 				{
@@ -424,79 +435,79 @@
 					"define" : "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
 				},
 				{
-					"backtrace" : 21,
+					"backtrace" : 22,
 					"define" : "TF_PSA_CRYPTO_USER_CONFIG_FILE=\"mbedtls/esp_config.h\""
 				},
 				{
-					"backtrace" : 17,
+					"backtrace" : 18,
 					"define" : "_GLIBCXX_HAVE_POSIX_SEMAPHORE"
 				},
 				{
-					"backtrace" : 17,
+					"backtrace" : 18,
 					"define" : "_GLIBCXX_USE_POSIX_SEMAPHORE"
 				},
 				{
-					"backtrace" : 17,
+					"backtrace" : 18,
 					"define" : "_GNU_SOURCE"
 				},
 				{
-					"backtrace" : 17,
+					"backtrace" : 18,
 					"define" : "_POSIX_READER_WRITER_LOCKS"
 				}
 			],
 			"includes" : 
 			[
 				{
-					"backtrace" : 22,
+					"backtrace" : 23,
 					"path" : "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/config"
 				},
 				{
-					"backtrace" : 23,
+					"backtrace" : 24,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/port/include"
 				},
 				{
-					"backtrace" : 23,
+					"backtrace" : 24,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/esp_crt_bundle/include"
 				},
 				{
-					"backtrace" : 23,
+					"backtrace" : 24,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/port/psa_driver/include"
 				},
 				{
-					"backtrace" : 24,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/include"
+					"backtrace" : 25,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/p256-m"
 				},
 				{
-					"backtrace" : 24,
+					"backtrace" : 25,
 					"path" : "D:/My-Projects/VisualStudio_Sources/repos/ESP32-IDF_Test/firmware/build/esp-idf/mbedtls/mbedtls/tf-psa-crypto/include"
 				},
 				{
-					"backtrace" : 24,
+					"backtrace" : 25,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/include"
 				},
 				{
-					"backtrace" : 24,
+					"backtrace" : 25,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/core"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/dispatch"
+				},
+				{
+					"backtrace" : 25,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/include"
 				},
 				{
-					"backtrace" : 24,
+					"backtrace" : 25,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/include"
+				},
+				{
+					"backtrace" : 25,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m"
 				},
 				{
-					"backtrace" : 24,
+					"backtrace" : 25,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp/include"
-				},
-				{
-					"backtrace" : 24,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/include/tf-psa-crypto/private/everest"
-				},
-				{
-					"backtrace" : 24,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/include/tf-psa-crypto/private/everest/kremlib"
-				},
-				{
-					"backtrace" : 24,
-					"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/core"
 				},
 				{
 					"backtrace" : 1,
@@ -757,6 +768,18 @@
 				{
 					"backtrace" : 1,
 					"path" : "C:/esp/v6.1.1/esp-idf/components/lwip/port/esp32xx/include/sys"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_security/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_hal_security/esp32c3/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/esp/v6.1.1/esp-idf/components/esp_hal_security/include"
 				}
 			],
 			"language" : "C",
@@ -770,10 +793,10 @@
 	"dependencies" : 
 	[
 		{
-			"id" : "__idf_esp_hal_timg::@53c473d355018c2d467c"
+			"id" : "platform::@ac47b9366e95332d0a41"
 		}
 	],
-	"id" : "everest::@bd166568d058866ca50c",
+	"id" : "p256-m::@0896fe22fa231c6e3605",
 	"interfaceCompileDependencies" : 
 	[
 		{
@@ -882,6 +905,10 @@
 		{
 			"backtrace" : 1,
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_security::@5b2a55663fe2034faa8b"
 		}
 	],
 	"linkLibraries" : 
@@ -937,14 +964,18 @@
 		{
 			"backtrace" : 1,
 			"id" : "__idf_riscv::@5eeb1a2ca709d020776e"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_security::@5b2a55663fe2034faa8b"
 		}
 	],
-	"name" : "everest",
-	"nameOnDisk" : "libeverest.a",
+	"name" : "p256-m",
+	"nameOnDisk" : "libp256-m.a",
 	"paths" : 
 	{
-		"build" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/drivers/everest",
-		"source" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest"
+		"build" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m",
+		"source" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m"
 	},
 	"sourceGroups" : 
 	[
@@ -962,13 +993,13 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/library/x25519.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/p256-m_driver_entrypoints.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/library/Hacl_Curve25519_joined.c",
+			"path" : "C:/esp/v6.1.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/p256-m/p256-m.c",
 			"sourceGroupIndex" : 0
 		}
 	],
